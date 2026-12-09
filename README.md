@@ -71,6 +71,7 @@ class Solution {
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sravanthikottakota21-web/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sravanthikottakota21-web/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 ## Monotonic Stack
 |  |
@@ -84,6 +85,7 @@ class Solution {
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sravanthikottakota21-web/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/sravanthikottakota21-web/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/sravanthikottakota21-web/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/sravanthikottakota21-web/leetcode-solutions/tree/master/0412-fizz-buzz) |
 ## Simulation
@@ -214,4 +216,8 @@ class Solution {
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/sravanthikottakota21-web/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sravanthikottakota21-web/leetcode-solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
